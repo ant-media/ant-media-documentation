@@ -24,6 +24,7 @@ Browse more at the [Ant Media Marketplace](https://antmedia.io/marketplace/).
 | **Clip Creator** | Generate MP4 clips from HLS segments | [Blog](https://antmedia.io/capture-mp4-clips-with-ant-media-clip-creator-plugin/) |
 | **HLS Merger** | Combine multiple HLS streams into one output | AMS v2.6.2+ · [Blog](https://antmedia.io/supercharge-hls-streaming-with-hlsmerger-plugin/) |
 | **Zixi** | Zixi protocol ingest and distribution | [GitHub](https://github.com/ant-media/Plugins/tree/master/ZixiPlugin) |
+| **SCTE-35** | SCTE-35 cues on SRT ingest, written as HLS ad markers | [Ad Insertion](../../ad-insertion/overview.md) |
 
 ## Filter Plugin
 
