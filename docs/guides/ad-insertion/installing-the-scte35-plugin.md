@@ -5,6 +5,14 @@ keywords: [SCTE-35 plugin, installation, SRT ingest, HLS, Ant Media Server]
 sidebar_position: 2
 ---
 
+SCTE-35 is an industry standard used in live broadcasting to signal when an advertisement break should start and end.
+
+For example, during a live sports broadcast, a broadcaster can send SCTE-35 markers to indicate a 30-second commercial break. Ant Media Server detects these markers from the incoming SRT stream and adds the corresponding ad markers to the HLS playlist.
+
+A downstream ad insertion service, such as AWS Elemental MediaTailor, uses these markers to replace the original content with advertisements and resume the live broadcast once the break ends.
+
+Ant Media Server handles the detection and signaling of ad breaks, while the actual ad insertion is performed by the downstream service.
+
 # Installation & Usage
 
 Follow these steps on the AMS instance that receives the SRT stream and serves the HLS origin. The commands use the default install directory, `/usr/local/antmedia`, and the example application `LiveApp`. Substitute your own installation path and application name where they differ.
