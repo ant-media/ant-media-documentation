@@ -42,7 +42,7 @@ Back up `/usr/local/antmedia/webapps/LiveApp/WEB-INF/web.xml`. For each applicat
 Enable HLS muxing in the application. In **Settings → Advanced**, keep `program_date_time` in `hlsflags`. It is enabled by default. If you have overridden the flags, add it back while retaining the other flags you use. This example shows how `red5-web.properties` specifies both flags.
 
 ```properties
-settings.hlsflags=delete_segments+program_date_time
+hlsflags=delete_segments+program_date_time
 ```
 
 ## 3. Restart AMS and check the log
