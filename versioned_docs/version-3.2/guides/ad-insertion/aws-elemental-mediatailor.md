@@ -1,5 +1,5 @@
 ---
-title: Testing with MediaTailor
+title: AWS Media Tailor Integration
 description: Connect a cue-marked Ant Media Server HLS origin to AWS Elemental MediaTailor and verify a live ad break.
 keywords: [AWS Elemental MediaTailor, SCTE-35, SSAI, VAST, HLS, Ant Media Server]
 sidebar_position: 3
