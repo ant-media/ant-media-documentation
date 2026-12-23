@@ -44,6 +44,10 @@ After install, the sample app launches:
 
 ![Sample app](https://github.com/user-attachments/assets/a8f14bfd-a6ca-419f-ba1c-98c9dc31c09c)
 
+## Run on iOS
+
+To set up and run the Flutter sample app on a physical iPhone, follow our [Flutter video conferencing guide](https://antmedia.io/flutter-video-conference-app-for-ios-android-web-and-desktop/). It covers Xcode signing, Developer Mode, device trust, and connecting the app to Ant Media Server.
+
 ## Next step
 
 Configure the WebSocket URL and try [Publish](/guides/developer-sdk-and-api/sdk-integration/flutter-sdk/webrtc-samples/publish/) or other [Flutter samples](/category/flutter-sdk-samples/).
