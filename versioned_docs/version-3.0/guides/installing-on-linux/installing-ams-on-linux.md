@@ -1,13 +1,13 @@
 ---
 title: Install on Linux
-description: Installing Ant Media Server on Linux. You may install AMS on Ubuntu, CentOS, Rocky Linux, Alma Linux.
+description: Installing Ant Media Server on Linux. You may install AMS on Ubuntu, CentOS, Rocky Linux, Alma Linux and Debian.
 keywords: [Install Ant Media Server on Ubuntu, CentOS, Rocky Linux, Alma Linux, Install SSL on AMS, Cluster Installation, Ant Media Server Documentation, Ant Media Server Tutorials]
 sidebar_position: 1
 ---
 
 # Install AMS on Linux
 
-Ant Media can be installed on Linux, specifically Ubuntu (20.04, 22.04, and 24.04), CentOS 9, Rocky Linux 9 and Alma Linux 9. It is compatible with both the x86-64 and Arm64 architectures.
+Ant Media can be installed on Linux, specifically Ubuntu (20.04, 22.04, and 24.04), CentOS 9, Rocky Linux 9 and Alma Linux 9 and Debian 12/13. It is compatible with both the x86-64 and Arm64 architectures.
 
 To run AMS on a single instance, you'll need at least 4 vCPU dedicated compute optimized servers with 8 GB of RAM. In terms of smooth read-write performance, SSD disks are highly recommended.
 
