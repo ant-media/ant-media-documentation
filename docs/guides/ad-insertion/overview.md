@@ -1,5 +1,5 @@
 ---
-title: Overview, Features & Requirements
+title: Overview
 description: See how the SCTE-35 plugin turns cue messages in an SRT feed into HLS markers for server-side ad insertion.
 keywords: [SCTE-35, SRT, HLS ad markers, SSAI, Ant Media Server]
 sidebar_position: 1
