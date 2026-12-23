@@ -19,7 +19,7 @@ By the end of this guide, AMS will be installed and running as a service, its po
 
 Make sure you have:
 
-- **A supported OS**: Ubuntu 20.04, 22.04, 24.04 or 26.04, CentOS 9, Rocky Linux 9, or Alma Linux 9 (x86-64 or Arm64)
+- **A supported OS**: Ubuntu 20.04, 22.04, 24.04 or 26.04, CentOS 9, Rocky Linux 9, or Alma Linux 9 (x86-64 or Arm64) and Debian 12/13.
 - **Enough hardware**: at least 4 vCPUs (compute-optimized) and 8 GB RAM for a single instance. SSD storage is recommended for smooth read/write performance
 - **Root or sudo access** on the server
 - **A license key**, only if you're installing the Enterprise Edition. You don't need one for the Community Edition.
